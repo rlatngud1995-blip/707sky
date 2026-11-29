@@ -157,6 +157,7 @@ export default async function ProvincePage({
         },
 
         provider: {
+          "@id": `${SITE}/#business`,
           "@type":
             "Organization",
 

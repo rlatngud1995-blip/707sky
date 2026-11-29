@@ -217,6 +217,7 @@ export default async function RegionVehiclePage({
           canonical,
 
         provider: {
+          "@id": `${SITE}/#business`,
           "@type":
             "Organization",
 

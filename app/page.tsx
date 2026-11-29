@@ -186,6 +186,10 @@ export default function Home() {
               작업지역
             </a>
 
+            <Link href="/guide">
+              이용가이드
+            </Link>
+
             <a
               href={`tel:${PHONE}`}
             >
@@ -315,6 +319,64 @@ export default function Home() {
               다양한 고소작업 현장에 대응합니다.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* GEO SUMMARY */}
+      <section className="proSection" id="summary">
+        <div className="proInner">
+          <span className="smallTitle">
+            707 SKY AT A GLANCE
+          </span>
+
+          <h2 className="proTitle">
+            707스카이 한눈에 보기
+          </h2>
+
+          <p className="proLead">
+            <strong>707스카이</strong>는 서울·경기·인천 수도권에서
+            1톤부터 5톤까지 스카이차(고소작업차)를 기사 포함으로 배차하는
+            스카이차 전문 업체입니다. 간판 설치·철거, 건물 외벽 보수,
+            전기·조명, 공장·창고 철골, 현수막 작업에 맞는 차량을
+            작업 높이와 현장 진입 조건을 보고 안내합니다.
+          </p>
+
+          <div className="proTableWrap">
+            <table className="proTable">
+              <tbody>
+                <tr>
+                  <td>출동 지역</td>
+                  <td>서울 25개 구 · 경기도 시·군 · 인천 구·군</td>
+                </tr>
+                <tr>
+                  <td>보유 차량</td>
+                  <td>1톤 · 2.5톤 · 3.5톤 · 4.5톤 · 5톤 스카이차 (운전·조작 기사 동행)</td>
+                </tr>
+                <tr>
+                  <td>이용 단위</td>
+                  <td>1시간 기본 · 오전/오후 4시간 · 하루 8시간</td>
+                </tr>
+                <tr>
+                  <td>요금 기준</td>
+                  <td>전국 스카이협회 표준 단가표 · 1~3.5톤 기본 30만원, 하루 60만원</td>
+                </tr>
+                <tr>
+                  <td>주요 작업</td>
+                  <td>간판 · 외벽 · 전기·조명 · 철골 · 현수막 · 창호 · 시설물 고소작업</td>
+                </tr>
+                <tr>
+                  <td>상담</td>
+                  <td>
+                    <a href={`tel:${PHONE}`}>{DISPLAY_PHONE}</a> · 현장 사진을 문자로 보내면 차량과 예상 시간을 먼저 안내
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <Link href="/guide" className="proSmsLink">
+            스카이차 톤수 고르는 법·요금 기준 자세히 보기 →
+          </Link>
         </div>
       </section>
 
@@ -874,6 +936,12 @@ export default function Home() {
 
           <p>
             대표번호 {DISPLAY_PHONE}
+          </p>
+
+          <p>
+            <Link href="/guide" style={{ color: "inherit" }}>
+              스카이차 이용 가이드
+            </Link>
           </p>
         </div>
 

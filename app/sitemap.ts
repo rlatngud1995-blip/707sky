@@ -13,7 +13,7 @@ const SITE =
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now =
-    new Date("2026-11-22");
+    new Date("2026-11-29");
 
   const mainPages: MetadataRoute.Sitemap = [
     {
@@ -72,6 +72,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
         0.9,
     },
   ];
+
+  mainPages.splice(1, 0, {
+    url:
+      `${SITE}/guide`,
+
+    lastModified:
+      now,
+
+    changeFrequency:
+      "monthly",
+
+    priority:
+      0.95,
+  });
 
   const vehiclePages: MetadataRoute.Sitemap =
     vehicles.map(

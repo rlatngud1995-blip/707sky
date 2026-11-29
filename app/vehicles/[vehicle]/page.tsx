@@ -208,6 +208,7 @@ export default async function VehiclePage({
           canonical,
 
         provider: {
+          "@id": `${SITE}/#business`,
           "@type":
             "Organization",
 

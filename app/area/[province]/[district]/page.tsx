@@ -199,6 +199,7 @@ export default async function RegionPage({
         },
 
         provider: {
+          "@id": `${SITE}/#business`,
           "@type":
             "Organization",
 
