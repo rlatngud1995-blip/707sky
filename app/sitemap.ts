@@ -13,7 +13,7 @@ const SITE =
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now =
-    new Date("2026-11-29");
+    new Date("2026-12-02");
 
   const mainPages: MetadataRoute.Sitemap = [
     {

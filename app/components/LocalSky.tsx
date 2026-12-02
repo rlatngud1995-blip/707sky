@@ -26,6 +26,11 @@ export default function LocalSky({ region, vehicle }: { region: RegionLike; vehi
         <h2 style={h2}>{c.heading}</h2>
         <p style={p}>{c.lead}</p>
         <p style={p}>{c.localNote}</p>
+        {c.paras.map((t) => (
+          <p key={t} style={p}>
+            {t}
+          </p>
+        ))}
         {c.vehicleTip && <p style={p}>{c.vehicleTip}</p>}
         <div style={{ marginTop: 6 }}>
           {c.tags.map((t) => (
@@ -37,8 +42,21 @@ export default function LocalSky({ region, vehicle }: { region: RegionLike; vehi
       </div>
 
       <div style={card}>
+        <span style={eyebrow}>SUMMARY</span>
+        <h2 style={h2}>{region.name} {vehicle ? vehicle.name + " " : ""}스카이차 한눈에 보기</h2>
+        <dl style={{ margin: 0 }}>
+          {c.summary.map((it) => (
+            <div key={it.k} style={{ borderTop: "1px solid #e4e5dd", padding: "10px 0" }}>
+              <dt style={{ fontWeight: 900, fontSize: 13 }}>{it.k}</dt>
+              <dd style={{ ...p, margin: "4px 0 0" }}>{it.v}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div style={card}>
         <span style={eyebrow}>REQUEST</span>
-        <h2 style={h2}>{region.name}에서 이런 작업을 많이 합니다</h2>
+        <h2 style={h2}>{c.situTitle}</h2>
         <ul style={{ ...p, paddingLeft: 20 }}>
           {c.situations.map((t) => (
             <li key={t}>{t}</li>
@@ -54,7 +72,7 @@ export default function LocalSky({ region, vehicle }: { region: RegionLike; vehi
 
       <div style={card}>
         <span style={eyebrow}>FAQ</span>
-        <h2 style={h2}>자주 묻는 질문</h2>
+        <h2 style={h2}>{region.name} 스카이차 자주 묻는 질문</h2>
         {c.faq.map((f) => (
           <details key={f.q} style={{ borderTop: "1px solid #e4e5dd", padding: "13px 0" }}>
             <summary style={{ fontWeight: 800, cursor: "pointer" }}>{f.q}</summary>
